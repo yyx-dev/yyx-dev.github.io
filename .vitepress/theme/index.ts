@@ -22,10 +22,13 @@ import warning from "./components/warning.vue";
 
 import Layout from "./components/layout.vue";
 
-import "./style.css";
+import "./color.css";
 import "./feature.css";
 import "./fixed.css";
+import "./font.css";
 import "./perfect-list.css";
+import "./print.css";
+import "./style.css";
 
 if (import.meta.env.PROD) {
   import('./disable-print.css')

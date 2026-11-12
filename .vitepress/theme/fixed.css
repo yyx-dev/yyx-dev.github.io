@@ -33,11 +33,3 @@ sup {
 h1, h2, h3, h4, h5, h6 {
   scroll-margin-top: calc(var(--vp-nav-height) + 70px);
 }
-
-/*
- * 调整pre标签的字体大小和代码块一致，但不能影响代码块和info容器内的pre
- */
-
-pre:not(.vp-code):not(.info pre) {
-    font-size: var(--vp-code-font-size);
-}

@@ -1,0 +1,48 @@
+/*
+ * 设置控件question, analysis, stress的字体
+ */
+
+@font-face {
+    font-family: 'STHeiti';
+    src: url('/fonts/STHeiti.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'STSong';
+    src: url('/fonts/STSong.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'STKaiti';
+    src: url('/fonts/STKaiti.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --font-family-question: "Times New Roman", "STKaiti";
+    --font-family-analysis: "Times New Roman", "STKaiti";
+    --font-family-syllabus: "Times New Roman", "STSong";
+    --font-family-title:    "Times New Roman", "STHeiti";
+    --font-family-stress:   "Times New Roman";
+}
+
+/*
+ * 自定义试卷标题样式
+ */
+
+.custom-h2 {
+    font-family: var(--font-family-title);
+    text-align: center;
+    justify-content: center;
+}
+
+.custom-h3 {
+    font-family: var(--font-family-title);
+    font-size: 16px !important;
+    font-weight: bold;
+}
