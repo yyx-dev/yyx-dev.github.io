@@ -1,13 +1,16 @@
 export const menu = [
   {
-    text: "公共课",
-    items: [
-      { text: "高数基础", link: "/docs/General/01-高数基础" },
-      { text: "线代基础", link: "/docs/General/02-线代基础" },
-      { text: "高数强化", link: "/docs/General/03-高数强化" },
-      { text: "线代强化", link: "/docs/General/04-线代强化" },
-    ],
+    text: "千问办公AI智能体白嫖活动-领积分送会员！", link: "https://assets.qwenwork.cn/release/latest/qwenworkcn-setup-x64.exe?response-content-disposition=attachment%3Bfilename%3Dqwenworkcn-rentuibangDownload1061_setup-x64.exe"
   },
+  // {
+  //   text: "公共课",
+  //   items: [
+  //     { text: "高数基础", link: "/docs/General/01-高数基础" },
+  //     { text: "线代基础", link: "/docs/General/02-线代基础" },
+  //     { text: "高数强化", link: "/docs/General/03-高数强化" },
+  //     { text: "线代强化", link: "/docs/General/04-线代强化" },
+  //   ],
+  // },
   {
     text: "408原理",
     items: [
@@ -34,6 +37,7 @@ export const menu = [
       ]},
       { text: "", items: [
         { text: "历年真题", link: "/docs/408/13-历年真题" },
+        { text: "每日一题", link: "/docs/408/14-每日一题" },
       ]},
     ],
   },

@@ -5,6 +5,7 @@
 $MEMORY_LIMIT_MB = 12288 
 
 # 检查当前目录
+Set-Location -Path $PSScriptRoot
 $currentDir = Split-Path -Path (Get-Location) -Leaf
 if ($currentDir -ne "yyx-dev.github.io") {
     Write-Host "当前目录为 $currentDir，请将脚本移动至 yyx-dev.github.io 执行" -ForegroundColor Red

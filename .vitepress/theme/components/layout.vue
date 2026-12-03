@@ -6,6 +6,7 @@ import mediumZoom from "medium-zoom";
 
 import adsterra from "./adsterra.vue";
 import adsense from "./adsense.vue";
+import adqwenwork from '../components/adqwenwork.vue'
 
 const { Layout } = DefaultTheme;
 const router = useRouter();
@@ -26,6 +27,9 @@ router.onAfterRouteChange = setupMediumZoom;
 
 <template>
   <Layout>
+    <template #doc-before>
+      <adqwenwork />
+    </template>
     <template #aside-ads-after>
       <adsense />
     </template>

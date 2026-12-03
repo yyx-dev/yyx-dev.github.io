@@ -40,7 +40,6 @@ export default withPwa(defineConfig({
 
     socialLinks: [
       { icon: "github", link: "https://github.com/yyx-dev" },
-      { icon: "gitee", link: "https://gitee.com/yyx_dev" },
     ],
 
     search: {
