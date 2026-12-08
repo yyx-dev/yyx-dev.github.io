@@ -1,5 +1,61 @@
 @media print {
-  html, body {
+  .VPNav,
+  .VPSidebar,
+  .VPDoc,
+  .VPContent,
+  .VPLocalNav,
+  .VPFooter,
+  .VPDocAside,
+  .VPHome,
+  .vp-doc {
     display: none !important;
+  }
+
+  .thanks {
+    display: block !important;
+    position: static !important;
+    width: 100%;
+    padding: 35mm 16mm 0;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.9;
+  }
+
+  .thanks h1 {
+    font-size: 34px;
+    margin: 0 0 28px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .thanks h2 {
+    font-size: 22px;
+    font-weight: 500;
+    margin: 0 0 22px;
+    line-height: 1.9;
+    max-width: 720px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+  }
+
+  .thanks {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10mm;
+  }
+
+  .images img {
+    width: 90mm;
+    height: auto;
+    object-fit: contain;
   }
 }

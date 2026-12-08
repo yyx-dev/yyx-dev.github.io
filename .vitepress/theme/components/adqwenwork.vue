@@ -1,23 +1,22 @@
 <template>
   <div v-if="visible && isHome" ref="noticeRef" class="download-site">
     <a
-      class="download2-notice"
+      class="download-notice"
       :href="downloadUrl"
       rel="noopener noreferrer"
     >
-      <span class="download2-notice-main">
-        <span class="download2-notice-icon">
+      <span class="download-notice-main">
+        <span class="download-notice-icon">
           <img
             src="https://img.alicdn.com/imgextra/i1/O1CN019Gimo5xkNlC2XrKe_!!6000000004758-2-tps-1254-1254.png"
             alt=""
           />
         </span>
-        <span class="download2-notice-text">限时特惠：千问办公AI智能体白嫖活动！新用户首月送会员！再送500积分！</span>
+        <span class="download-notice-text">限时特惠：千问办公AI智能体白嫖活动！新用户首月送会员！再送500积分！点击本条，直接下载！</span>
       </span>
-      <span class="download2-notice-action">直接下载</span>
     </a>
     <button
-      class="download2-notice-close"
+      class="download-notice-close"
       type="button"
       aria-label="关闭"
       @click.prevent.stop="close"
@@ -105,7 +104,6 @@ watch(isHome, (home) => {
 </script>
 
 <style scoped>
-/* ── 主容器：承载泛光背景 ───────────────────────────── */
 .download-site {
   box-sizing: border-box;
   position: fixed;
@@ -118,53 +116,9 @@ watch(isHome, (home) => {
   align-items: center;
   justify-content: center;
 
-  /* 背景层：深色渐变 + 隔离，让伪元素扫光只在本层内叠加 */
   isolation: isolate;
   overflow: hidden;
-  background: linear-gradient(105deg, #092d24 4%, #074637 58%, #11624e);
   border-bottom: 1px solid var(--vp-c-divider);
-}
-
-/* 斜纹肌理 + 静态高光带（对应第二个文件的 ::before） */
-.download-site::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    repeating-linear-gradient(122deg, #edfff608 0 1px, transparent 1px 5px),
-    linear-gradient(
-      115deg,
-      transparent 47%,
-      #3af5c42b 62%,
-      #73c9ff40 70%,
-      #c183ff38 79%,
-      #ffc89126 88%,
-      transparent
-    );
-}
-
-/* 移动的泛光光带（对应第二个文件的 ::after + keyframes） */
-.download-site::after {
-  content: "";
-  position: absolute;
-  inset: -25% 0;
-  z-index: -1;
-  pointer-events: none;
-  background: linear-gradient(
-    114deg,
-    transparent 26%,
-    #44ffc024 37%,
-    #a1ffdc49 45%,
-    #f1fffc65 49%,
-    #91c4ff52 53%,
-    #db9eff48 57%,
-    #ffda9e30 62%,
-    transparent 73%
-  );
-  transform: translateX(30%);
-  animation: download-sheen 5.5s ease-in-out infinite alternate;
 }
 
 @keyframes download-sheen {
@@ -176,8 +130,7 @@ watch(isHome, (home) => {
   .download-site::after { animation: none; }
 }
 
-/* ── 链接主体 ───────────────────────────────────────── */
-.download-site .download2-notice {
+.download-site .download-notice {
   box-sizing: border-box;
   position: relative;
   z-index: 1;
@@ -200,11 +153,7 @@ watch(isHome, (home) => {
   min-width: 0;
 }
 
-.download-site .download2-notice:hover {
-  background: #ffffff14;
-}
-
-.download2-notice-main {
+.download-notice-main {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -212,21 +161,20 @@ watch(isHome, (home) => {
   min-width: 0;
 }
 
-.download2-notice-icon {
+.download-notice-icon {
   display: flex;
   align-items: center;
   flex-shrink: 0;
 }
 
-.download2-notice-icon img {
+.download-notice-icon img {
   width: 24px;
   height: 24px;
   display: block;
 }
 
-/* 文字：改为亮色，才能在深色泛光背景上可读 */
-.download2-notice-text {
-  background-image: linear-gradient(120deg, #c8ffda, #b0ffd5, #e5f8ee);
+.download-notice-text {
+  background-image: linear-gradient(120deg, #2f9e5f, #1f8f99, #6a5acd);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -234,7 +182,7 @@ watch(isHome, (home) => {
   font-weight: 600;
 }
 
-.dark .download2-notice-text {
+.dark .download-notice-text {
   background-image: linear-gradient(120deg, #c8ffda, #adf8f9, #bcabff);
   -webkit-background-clip: text;
   background-clip: text;
@@ -242,20 +190,7 @@ watch(isHome, (home) => {
   -webkit-text-fill-color: transparent;
 }
 
-.download2-notice-action {
-  flex-shrink: 0;
-  white-space: nowrap;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 24px;
-  color: #ddffe9;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  cursor: pointer;
-}
-
-/* ── 关闭按钮：配合深色背景改为浅色描边 ─────────────── */
-.download2-notice-close {
+.download-notice-close {
   position: relative;
   z-index: 1;
   flex: none;
@@ -267,43 +202,13 @@ watch(isHome, (home) => {
   height: 28px;
   margin: 0 12px;
   padding: 0;
-  border: 1px solid #ffd78d66;
-  border-radius: 9999px;
-  background: #33270fc9;
-  color: #ffe6b2;
   cursor: pointer;
   transition: background-color .18s, color .18s, transform .18s;
   -webkit-tap-highlight-color: transparent;
 }
 
-.download2-notice-close:hover {
-  background: #5a4520;
-  color: #fff;
+.download-notice-close:hover {
   transform: scale(1.08);
 }
 
-.download2-notice-close:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: 2px;
-}
-
-/* ── 响应式 ─────────────────────────────────────────── */
-@media (max-width: 768px) {
-  .download-site .download2-notice {
-    height: auto;
-    min-height: 52px;
-    font-size: 13px;
-    flex-wrap: wrap;
-    padding: 10px 16px;
-  }
-  .download2-notice-main {
-    flex-wrap: wrap;
-  }
-  .download2-notice-action {
-    margin-left: auto;
-  }
-  .download2-notice-close {
-    margin: 0 8px;
-  }
-}
 </style>

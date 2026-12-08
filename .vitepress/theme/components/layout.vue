@@ -4,10 +4,10 @@ import { onMounted } from "vue";
 import { useRouter } from "vitepress";
 import mediumZoom from "medium-zoom";
 
-import adsterra from "./adsterra.vue";
-import adsense from "./adsense.vue";
-import adqwenwork_offer from '../components/adqwenwork-offer.vue'
-import adqwenwork_notice from '../components/adqwenwork-notice.vue'
+import thanks from '../components/thanks.vue'
+import adsense from "../components/adsense.vue";
+import adsterra from "../components/adsterra.vue";
+import adqwenwork from '../components/adqwenwork.vue'
 
 const { Layout } = DefaultTheme;
 const router = useRouter();
@@ -29,10 +29,8 @@ router.onAfterRouteChange = setupMediumZoom;
 <template>
   <Layout>
     <template #layout-top>
-      <adqwenwork_notice />
-    </template>
-    <template #doc-before>
-      <adqwenwork_offer />
+      <thanks />
+      <adqwenwork />
     </template>
     <template #aside-ads-after>
       <adsense />
