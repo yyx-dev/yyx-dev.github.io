@@ -1,16 +1,6 @@
 export const menu = [
-  {
-    text: "千问办公AI白嫖活动！", link: "https://assets.qwenwork.cn/release/latest/qwenworkcn-setup-x64.exe?response-content-disposition=attachment%3Bfilename%3Dqwenworkcn-rentuibangDownload1061_setup-x64.exe"
-  },
-  // {
-  //   text: "公共课",
-  //   items: [
-  //     { text: "高数基础", link: "/docs/General/01-高数基础" },
-  //     { text: "线代基础", link: "/docs/General/02-线代基础" },
-  //     { text: "高数强化", link: "/docs/General/03-高数强化" },
-  //     { text: "线代强化", link: "/docs/General/04-线代强化" },
-  //   ],
-  // },
+  { text: "千问办公AI白嫖活动！", link: "https://assets.qwenwork.cn/release/latest/qwenworkcn-setup-x64.exe?response-content-disposition=attachment%3Bfilename%3Dqwenworkcn-rentuibangDownload1061_setup-x64.exe" },
+  { text: "圣诞树", link: "/christmas-tree.html", target: "_self" },
   {
     text: "408原理",
     items: [
