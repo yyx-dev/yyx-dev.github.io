@@ -1,6 +1,6 @@
 export const menu = [
   {
-    text: "千问办公AI智能体白嫖活动-领积分送会员！", link: "https://assets.qwenwork.cn/release/latest/qwenworkcn-setup-x64.exe?response-content-disposition=attachment%3Bfilename%3Dqwenworkcn-rentuibangDownload1061_setup-x64.exe"
+    text: "千问办公AI白嫖活动！", link: "https://assets.qwenwork.cn/release/latest/qwenworkcn-setup-x64.exe?response-content-disposition=attachment%3Bfilename%3Dqwenworkcn-rentuibangDownload1061_setup-x64.exe"
   },
   // {
   //   text: "公共课",
@@ -38,6 +38,7 @@ export const menu = [
       { text: "", items: [
         { text: "历年真题", link: "/docs/408/13-历年真题" },
         { text: "每日一题", link: "/docs/408/14-每日一题" },
+        { text: "模拟题", link: "/docs/408/15-模拟题" },
       ]},
     ],
   },
